@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CV NAS</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <header>
+        <nav>
+            <div class="nav-cont">
+                <li class="nav-ops">
+                    <img src="ascii-art-removebg-preview.png">
+                    <a href="#intro">INTRO</a>
+                    <a href="#skill">SKILL</a>
+                    <a href="#hobby">HOBBIES</a>
+                </li>
+            </div>
+        </nav>
+    </header>
+    <body>
+        <section id="intro">
+        <div class="pro-box">
+        <div class="profile">
+        <img src="nas.jpg" class="floating">
+        <h1>About Me</h1>
+        <p>Saya adalah alumni dari SMAS Unggulan AL Azhar Medan dan saya sekarang adalah seorang mahasiswa di Universitas Sumatra Utara jurusan Teknologi Informasi <br>di Fakultas Ilmu Komputer dan Teknologi Informasi. Saya memiliki minat dibidang pemrograman dan ingin selalu mempelajari hal-hal tentang teknologi.</p>
+        <hr>
+        </div>
+        <div class="biodata">
+        <p>Nama lengkap         : <br>Nabil Akbar Soufyan</p>
+        <p>Tempat/tanggal lahir : <br>Medan, 21 april 2008</p>
+        <p>No. telepon          : <br>087791711698</p>
+        <p>Email                : <br>nabilakbarsss074@gmail.com</p>
+        <a href="https://github.com/DemonAITYX" target="_blank"> Github               : <br>DemonAITYX</a>
+        <a href="https://www.instagram.com/nas21.04?igsh=czg1enNnd2ZneDds" target="_blank">Instagram            : <br>@nas21.04</a>
+        <p>Alamat               : <br>Jalan Karya Wisata Komplek Griya Mawar Wisata blok B7</p>
+        </div>
+        </div>
+      </section>
+
+      <section id="skill">
+        <div class="skill-box">
+            <div class="info">
+                <h1>SKILLS</h1>
+                <hr>
+            </div>
+                <div class="skills">
+                    <p>UI/UX</p>
+                    <p>C++</p>
+                    <p>C</p>
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>3D Editing</p>
+                    <p>PHP</p>
+                    <p>MySQL</p>
+                </div>
+            </div>
+
+            <div class="tool-box">
+            <div class="tool">
+                <h1>TOOLS</h1>
+                <hr>
+            </div>
+            <div class="tool-info">
+                <p>Visual Studio Code</p>
+                <p>File Explorer</p>
+                <p>Bootstrap</p>
+                <p>XAMPP</p>
+                <p>Microsoft Word</p>
+                <p>Blender</p>
+            </div>
+        </div>
+      </section>
+      
+      <section id="hobby">
+        <div class="hobby-box">
+            <div class="hobby-info">
+                <h1>HOBBIES</h1>
+                <hr>
+            </div>
+            <div class="hobbies">
+                <div class="overlay">
+                    <img src="pexels-jeshoots-com-147458-442576.jpg">
+                    <p>Gaming</p>
+                </div>
+                <div class="overlay">
+                    <img src="screenshot 2026-02-08 194142.png">
+                    <p>3D Editing</p>
+                </div>
+                <div class="overlay">
+                    <img src="pexels-42north-1407322.jpg">
+                    <p>Playing Guitar</p>
+                </div>
+                <div class="overlay">
+                    <img src="coding-background-9izlympnd0ovmpli.jpg">
+                    <p>Coding</p>
+                </div>
+                <div class="overlay">
+                    <img src="2637417.jpg">
+                    <p>Listening to Music</p>
+                </div>
+                <div class="overlay">
+                    <img src="what-is-f1-racei3pe.jpg">
+                    <p>Racing</p>
+                </div>
+            </div>
+        </div>
+      </section>
+    </body>
+
+<script>
+    window.addEventListener("scroll", () => {
+    const scrollTop = window.scrollY;
+    const maxScroll =
+        document.documentElement.scrollHeight - window.innerHeight;
+
+    const ratio = Math.min(scrollTop / maxScroll, 1);
+
+    const start = 221;
+    const end = 30;
+
+    const value = Math.round(start - (start - end) * ratio);
+
+    document.body.style.backgroundColor =
+        `rgb(${value}, ${value}, ${value})`;
+    });
+</script>
